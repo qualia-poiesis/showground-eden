@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 122560,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-eden\\dist\\showground-eden.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-eden/dist/showground-eden.10d",
     "sha256": "c4c9d8948c431634e1e127456cc3ea861f7656931fc155bc0580ef2ffda3885e"
   },
   "textures": {
