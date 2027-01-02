@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 658624,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-eden\\dist\\showground-eden.10d",
+    "path": "showground-eden/dist/showground-eden.10d",
     "sha256": "d467261fb9e585994d17e9f60e243f18f3852a975f8e87f4286d74c35f81b0b4"
   },
   "textures": {
     "asset_key": "outputs/showground-eden.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-eden\\dist\\showground-eden.hmc",
+    "hmc_path": "showground-eden/dist/showground-eden.hmc",
     "hmc_sha256": "a18319ebfcefd60f94174fa900c99d0c27d9303b2d4890ec64b2aab720743dbf",
     "requested": 0,
     "resident": 0
